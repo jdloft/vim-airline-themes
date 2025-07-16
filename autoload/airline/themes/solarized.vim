@@ -68,7 +68,7 @@ function! airline#themes#solarized#refresh()
     let s:orange  = {'t': s:ansi_colors ?   9 : (s:tty ? '1' : 166), 'g': '#cb4b16'}
     let s:red     = {'t': s:ansi_colors ?   1 : (s:tty ? '1' : 160), 'g': '#dc322f'}
     let s:magenta = {'t': s:ansi_colors ?   5 : (s:tty ? '5' : 125), 'g': '#d33682'}
-    let s:violet  = {'t': s:ansi_colors ?  19 : (s:tty ? '5' : 61 ), 'g': '#6c71c4'}
+    let s:violet  = {'t': s:ansi_colors ?  61 : (s:tty ? '5' : 61 ), 'g': '#6c71c4'}
     let s:blue    = {'t': s:ansi_colors ?   4 : (s:tty ? '4' : 33 ), 'g': '#268bd2'}
     let s:cyan    = {'t': s:ansi_colors ?   6 : (s:tty ? '6' : 37 ), 'g': '#2aa198'}
     let s:green   = {'t': s:ansi_colors ?   2 : (s:tty ? '2' : 64 ), 'g': '#859900'}
